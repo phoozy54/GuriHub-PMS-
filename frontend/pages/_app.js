@@ -12,6 +12,7 @@ import { ErrorBoundary } from '@/middleware/error-handler';
 import { ENV } from '@/config';
 import Head from 'next/head';
 import { Toaster } from 'react-hot-toast';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 function MyApp({ Component, pageProps }) {
   return (
@@ -54,6 +55,7 @@ function MyApp({ Component, pageProps }) {
                 draggable
                 pauseOnHover
               />
+              <SpeedInsights />
             </Layout>
           </ThemeProvider>
         </AuthProvider>
